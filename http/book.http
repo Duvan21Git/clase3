@@ -1,0 +1,16 @@
+###
+GET http://localHost:8080/api/books
+
+
+
+
+###
+
+POST http://localHost:8080/api/books
+Content-Type: application/json
+
+{
+    "isbn":"123456",
+    "title":"programando Java",
+    "author":"Duvan Hurtado"
+}
